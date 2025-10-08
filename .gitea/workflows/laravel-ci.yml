@@ -1,4 +1,4 @@
-name: First CI
+name: Laravel CI
 on:
   push:
     branches:
