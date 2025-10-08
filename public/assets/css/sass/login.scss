@@ -1,0 +1,507 @@
+@import "./variable.scss";
+header {
+  background: none !important;
+}
+.login-container {
+  padding-top: 110px;
+  padding-right: 20px;
+  padding-bottom: 60px;
+  text-align: center;
+  @media (max-width: 1199px) {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  h1 {
+    font-size: 46px;
+    color: white;
+    @media (max-width: 1299px) {
+      font-size: 32px;
+    }
+    @media (max-width: 991px) {
+      font-size: 24px;
+    }
+  }
+  p {
+    font-size: 16px;
+    color: #b2b4b7;
+  }
+
+  .login_sub_container {
+    @media (min-width: 768px) and (max-width: 991px) {
+      padding: 40px 20px;
+      width: 720px;
+      margin: 0 auto;
+    }
+    @media (max-width: 767px) {
+      padding: 10px 0px;
+    }
+
+    .container {
+      box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+      margin-top: 30px;
+      width: 1050px;
+      max-width: 100%;
+      min-height: 602px;
+      position: relative;
+      display: flex;
+      border-radius: 10px;
+      overflow: hidden;
+      background: linear-gradient(
+        180deg,
+        rgba(63, 58, 83, 0.4) 0%,
+        rgba(19, 17, 25, 0.4) 100%
+      );
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+
+      &::before,
+      &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background-image: linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0) 0%,
+          #ffffff 49%,
+          rgba(255, 255, 255, 0) 100%
+        );
+        z-index: 2;
+      }
+
+      &::before {
+        top: 0;
+      }
+
+      &::after {
+        bottom: 0;
+        height: 0.5px;
+      }
+
+      .form {
+        position: absolute;
+        top: 0;
+        height: 100%;
+        width: 50%;
+        transition: all ease-in-out 0.6s;
+
+        &.sign_up {
+          left: 0;
+          opacity: 0;
+          padding: 30px 70px 45px;
+          z-index: 1;
+          @media (max-width: 767px) {
+            width: 100%;
+            left: 100%;
+            padding: 30px 20px 30px;
+          }
+          h1 {
+            font-size: 24px;
+            color: white;
+            margin-bottom: 20px;
+            text-align: left;
+            @media (max-width: 991px) {
+              font-size: 18px;
+            }
+          }
+          form {
+            background-color: transparent;
+            display: flex;
+            gap: 24px;
+            flex-direction: column;
+            text-align: center;
+
+            .input_field {
+              position: relative;
+              width: 100%;
+              &.textarea_field {
+                textarea:not([rows]) {
+                  min-height: 10em;
+                }
+                label {
+                  top: 1.75rem;
+                }
+              }
+              input,
+              textarea {
+                width: 100%;
+                padding: 1rem 0.625rem;
+                background: transparent;
+                border: 1px solid #7058eda1;
+                border-radius: 0.625rem;
+                outline: none;
+                transition: 0.3s;
+                color: $white;
+                caret-color: #c94db5;
+                outline: 2px solid transparent;
+                outline-offset: 2px;
+                background-color: transparent;
+
+                &:hover,
+                &:focus {
+                  border-color: #7058ed;
+                }
+
+                @media (min-width: 1024px) {
+                  padding-left: 1.5rem;
+                }
+                &:focus-visible + label,
+                &:not(:placeholder-shown) + label {
+                  transform: translateY(-40px);
+                  font-size: 12px;
+                  padding: 1px 7px;
+                  background-color: #1c1d2a;
+                  color: #7058ed;
+                  backdrop-filter: blur(24px);
+                  transition: transform 0.7s ease;
+                }
+              }
+
+              label {
+                position: absolute;
+                left: 1rem;
+                top: 50%;
+                transform: translateY(-50%);
+                font-size: 1rem;
+                font-weight: 400;
+                padding: 0.25rem 0;
+                border-radius: 0.25rem;
+                color: #b2b4b7;
+                transition: 0.3s;
+                pointer-events: none;
+
+                @media (min-width: 1024px) {
+                  font-size: 1rem;
+                }
+              }
+            }
+
+            .cmn-btn {
+              @include cmn-btn;
+              text-decoration: none;
+              margin: 0 auto;
+
+              .icon {
+                left: 26px;
+
+                @media (max-width: 991px) {
+                  left: 18px;
+                }
+              }
+              &:hover {
+                .icon {
+                  left: -10px;
+                }
+              }
+            }
+          }
+          p {
+            margin: 12px 0 0;
+            span {
+              color: rgb(202, 82, 176);
+              cursor: pointer;
+              font-weight: 600;
+
+              &:hover {
+                text-decoration: underline;
+              }
+            }
+          }
+        }
+
+        &.sign_in {
+          left: 0;
+          z-index: 2;
+          padding: 120px 70px 60px;
+          opacity: 1;
+
+          @media (max-width: 991px) {
+            width: 100%;
+            padding: 40px 20px;
+          }
+
+          form {
+            background-color: transparent;
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+
+            h1 {
+              font-size: 24px;
+              color: white;
+              text-align: left;
+            }
+            .input_field {
+              position: relative;
+              width: 100%;
+              &.textarea_field {
+                textarea:not([rows]) {
+                  min-height: 10em;
+                }
+                label {
+                  top: 1.75rem;
+                }
+              }
+              input,
+              textarea {
+                width: 100%;
+                padding: 1rem 0.625rem;
+                background: transparent;
+                border: 1px solid #7058eda1;
+                border-radius: 0.625rem;
+                outline: none;
+                transition: 0.3s;
+                color: $white;
+                caret-color: #c94db5;
+                outline: 2px solid transparent;
+                outline-offset: 2px;
+                background-color: transparent;
+
+                &:hover,
+                &:focus {
+                  border-color: #7058ed;
+                }
+
+                @media (min-width: 1024px) {
+                  padding-left: 1.5rem;
+                }
+                &:focus-visible + label,
+                &:not(:placeholder-shown) + label {
+                  transform: translateY(-40px);
+                  font-size: 12px;
+                  padding: 1px 7px;
+                  background-color: #1c1d2a;
+                  color: #7058ed;
+                  backdrop-filter: blur(24px);
+                  transition: transform 0.7s ease;
+                }
+              }
+
+              label {
+                position: absolute;
+                left: 1rem;
+                top: 50%;
+                transform: translateY(-50%);
+                font-size: 1rem;
+                font-weight: 400;
+                padding: 0.25rem 0;
+                border-radius: 0.25rem;
+                color: #b2b4b7;
+                transition: 0.3s;
+                pointer-events: none;
+
+                @media (min-width: 1024px) {
+                  font-size: 1rem;
+                }
+              }
+            }
+
+            .forgot_password_section {
+              text-align: center;
+              p {
+                margin: 0;
+                font-size: 16px;
+                cursor: pointer;
+                &:hover {
+                  color: #c94db5;
+                  text-decoration: underline;
+                }
+              }
+            }
+
+            .cmn-btn {
+              @include cmn-btn;
+              text-decoration: none;
+              margin: 0px auto;
+              .icon {
+                left: -30px;
+                top: 11px;
+
+                @media (max-width: 991px) {
+                  top: 6px;
+                }
+              }
+              &:hover {
+                .icon {
+                  left: -62px;
+                }
+              }
+            }
+          }
+          p {
+            margin: 30px 0 0;
+            span {
+              color: rgb(202, 82, 176);
+              cursor: pointer;
+              font-weight: 600;
+
+              &:hover {
+                text-decoration: underline;
+              }
+            }
+          }
+        }
+      }
+      #forgotPasswordForm {
+        #backToLogin {
+          cursor: pointer;
+          color: #b2b4b7;
+          margin: 0;
+          &:hover {
+            text-decoration: underline;
+            color: rgb(202, 82, 176);
+          }
+        }
+        .cmn-btn {
+          @include cmn-btn;
+          text-decoration: none;
+          margin: 0px auto;
+          .icon {
+            left: 28px;
+          }
+          &:hover {
+            .icon {
+              left: -8px;
+            }
+          }
+        }
+      }
+
+      .overlay-container {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 50%;
+        height: 100%;
+        overflow: hidden;
+        transition: transform 0.6s ease-in-out;
+        z-index: 100;
+
+        @media (max-width: 991px) {
+          left: 0%;
+        }
+
+        .overlay {
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position: 0 0;
+          color: #fff;
+          position: relative;
+          left: -100%;
+          height: 100%;
+          width: 200%;
+          transform: translateX(0);
+          transition: transform 0.6s ease-in-out;
+
+          .overlay-panel {
+            position: absolute;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 0 30px;
+            text-align: center;
+            top: 0;
+            height: 100%;
+            width: 50%;
+            transform: translateX(0);
+            transition: transform 0.6s ease-in-out;
+
+            &.overlay-left {
+              transform: translateX(0%);
+              // @media (max-width: 767px) {
+              //   display: none;
+              // }
+
+              img {
+                @media (max-width: 991px) {
+                  display: none;
+                }
+              }
+            }
+
+            &.overlay-right {
+              right: -32px;
+              transform: translateX(0);
+
+              // @media (max-width: 767px) {
+              //   display: none;
+              // }
+
+              img {
+                transform: scaleX(-1);
+                @media (max-width: 991px) {
+                  display: none;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      &.right-panel-active {
+        .sign_in {
+          transform: translateX(100%);
+          opacity: 0;
+        }
+
+        .sign_up {
+          transform: translateX(100%);
+          opacity: 1;
+          z-index: 5;
+          animation: switch 0.5s;
+          @media (max-width: 991px) {
+            transform: translateX(0%);
+            width: 100%;
+          }
+          @media (max-width: 767px) {
+            transform: translateX(-100%);
+          }
+        }
+
+        .overlay-container {
+          transform: translateX(-100%);
+        }
+
+        .overlay {
+          transform: translateX(50%);
+        }
+
+        .overlay-left {
+          transform: translateX(0);
+        }
+
+        .overlay-right {
+          transform: translateX(20%);
+        }
+      }
+    }
+
+    @keyframes ani {
+      0% {
+        background-position: 0%;
+      }
+
+      100% {
+        background-position: 200%;
+      }
+    }
+
+    @keyframes switch {
+      0%,
+      49.99% {
+        opacity: 0;
+        z-index: 1;
+      }
+      50%,
+      100% {
+        opacity: 1;
+        z-index: 5;
+      }
+    }
+  }
+}

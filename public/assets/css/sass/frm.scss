@@ -1,0 +1,218 @@
+@import "./variable.scss";
+
+#accordion_sec {
+  padding: 96px 20px 90px;
+  position: relative;
+  @media (max-width: 991px) {
+    padding: 140px 0px 0px;
+  }
+
+  .pv_glow_bg {
+    position: absolute;
+    left: -10px;
+    top: -50px;
+    @media (max-width: 767px) {
+      display: none;
+    }
+  }
+  .accordion-tabs {
+    display: grid;
+    gap: 24px;
+    max-width: 600px;
+    margin: 0 auto;
+    border-right: 0px solid transparent;
+    transition: border 0.3s ease-in-out;
+
+    &.active-border {
+      border-right: 4px solid #000;
+    }
+    .accordion-tab {
+      padding-bottom: 30px;
+      position: relative;
+      &:after {
+        content: "";
+        background: #0c101b;
+        position: absolute;
+        width: 100%;
+        height: 60px;
+        filter: blur(10px);
+        bottom: 0;
+        left: -15px;
+        z-index: 1;
+      }
+      @media (max-width: 767px) {
+        padding: 0px 20px;
+      }
+    }
+  }
+
+  .tab_title {
+    cursor: pointer;
+    transition: all 1.5s ease-in-out;
+
+    h2 {
+      display: inline-block;
+      border-radius: 16px;
+      border-width: 1px;
+      border: 1px solid transparent;
+      margin-bottom: 4px;
+      box-shadow: 0px 0px 0.5px 0px #ffffff;
+      margin-bottom: 12px;
+      @media (max-width: 767px) {
+        background: linear-gradient(
+            60.95deg,
+            rgba(112, 88, 238, 0.75) 16.88%,
+            rgba(201, 77, 181, 0.75) 49.03%,
+            rgba(216, 165, 87, 0.75) 81.17%
+          )
+          border-box;
+        color: #fff;
+      }
+
+      p {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 140%;
+        color: #ffffff;
+        background-color: #00000087;
+        padding: 6px 22px;
+        border-radius: 16px;
+        border-width: 1px;
+        margin: 0;
+        @media (max-width: 767px) {
+          font-size: 12px;
+          padding: 3px 18px;
+        }
+      }
+    }
+
+    h3 {
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 140%;
+      margin-bottom: 4px;
+      transition: color 0.5s ease-in-out;
+      margin-bottom: 12px;
+      @media (max-width: 767px) {
+        background: linear-gradient(
+            5deg,
+            rgb(112, 88, 238) 16.88%,
+            rgb(201, 77, 181) 39.12%,
+            rgb(216, 165, 87) 61.36%
+          )
+          text;
+        -webkit-text-fill-color: transparent;
+        font-size: 20px;
+        line-height: 100%;
+      }
+    }
+  }
+
+  .tab-content {
+    width: 100%;
+    height: 0;
+    overflow: hidden;
+
+    @media (max-width: 767px) {
+      overflow: visible;
+      height: auto;
+    }
+  }
+
+  .tab_inner {
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding-right: 24px;
+    padding-bottom: 30px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+    color: #9e9e9e;
+    border-bottom: 1px solid #94a3b866;
+    p {
+      margin: 0;
+      @media (max-width: 991px) {
+        font-size: 16px;
+        line-height: 22px;
+      }
+    }
+  }
+
+  .accordion-content {
+    display: flex;
+    align-items: start;
+    gap: 60px;
+
+    @media (max-width: 767px) {
+      display: block;
+    }
+  }
+
+  .accordion-left {
+    width: 50%;
+    position: relative;
+    height: 400px;
+
+    @media (max-width: 767px) {
+      display: none;
+    }
+  }
+
+  .image-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .accordion-image {
+    position: absolute;
+    height: 120px;
+    object-fit: cover;
+    transition: all 1.5s ease-in-out;
+    filter: blur(1px);
+    opacity: 0.3;
+    transform: scale(1) rotate(0deg);
+    background: transparent;
+
+    &:nth-child(1) {
+      top: 0;
+      left: 60%;
+    }
+
+    &:nth-child(2) {
+      top: 40%;
+      left: 70%;
+    }
+
+    &:nth-child(3) {
+      top: 75%;
+      left: 54%;
+    }
+
+    &.active {
+      filter: blur(0px);
+      transform: scale(3) rotate(15deg);
+      z-index: 10;
+      opacity: 1;
+      top: 50% !important;
+      left: 50% !important;
+      transform: translate(-50%, -50%) scale(4) rotate(0deg);
+      transition: all 0.5s ease-in-out;
+    }
+  }
+}
+
+.frm_movile_img {
+  // padding-top: 130px;
+
+  // @media (max-width: 767px) {
+  //   padding-top: 100px;
+  // }
+  @media (min-width: 768px) {
+    display: none;
+  }
+}

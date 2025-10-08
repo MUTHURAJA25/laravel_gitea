@@ -1,0 +1,374 @@
+@import "./variable.scss";
+@property --border-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0turn;
+}
+#why_payvance {
+  padding: 130px 20px 90px;
+  @media (max-width: 991px) {
+    padding-top: 180px;
+  }
+  @media (max-width: 767px) {
+    padding: 200px 20px 0;
+  }
+
+  .container {
+    .item {
+      width: 384px;
+      height: 458px;
+      border-radius: 8px;
+      border-width: 0.01px;
+      border: 0.01px solid transparent;
+
+      @media (max-width: 1399px) {
+        width: auto;
+        height: 392px;
+
+        --border-angle: 0turn;
+        --main-bg: conic-gradient(
+          from var(--border-angle),
+          #1a2c2a 0%,
+          #1a2c2a 50%
+        );
+        border: solid 0.01px transparent;
+        --gradient-border: conic-gradient(
+          from var(--border-angle),
+          rgba(2, 237, 104, 0) 7.95474deg,
+          #7058ee 63.822552deg,
+          #c94db5 95deg,
+          #d8a557 21.393755deg,
+          rgba(10, 10, 10, 0) 182.574207deg,
+          rgba(10, 10, 10, 0) 204.015297deg,
+          #d8a557 246.393755deg,
+          #c94db5 276deg,
+          #7058ee 306deg,
+          rgba(0, 157, 255, 0) 354.246679deg
+        );
+        background: var(--main-bg) padding-box,
+          var(--gradient-border) border-box, var(--main-bg) border-box;
+        background-position: center center;
+        animation: bg-spin 4s;
+      }
+
+      @media (max-width: 991px) {
+        height: auto;
+      }
+
+      &:hover {
+        --border-angle: 0turn;
+        --main-bg: conic-gradient(
+          from var(--border-angle),
+          #1a2c2a 0%,
+          #1a2c2a 50%
+        );
+        border: solid 0.01px transparent;
+        --gradient-border: conic-gradient(
+          from var(--border-angle),
+          rgba(2, 237, 104, 0) 7.95474deg,
+          #7058ee 63.822552deg,
+          #c94db5 95deg,
+          #d8a557 21.393755deg,
+          rgba(10, 10, 10, 0) 182.574207deg,
+          rgba(10, 10, 10, 0) 204.015297deg,
+          #d8a557 246.393755deg,
+          #c94db5 276deg,
+          #7058ee 306deg,
+          rgba(0, 157, 255, 0) 354.246679deg
+        );
+        background: var(--main-bg) padding-box,
+          var(--gradient-border) border-box, var(--main-bg) border-box;
+        background-position: center center;
+        animation: bg-spin 4s;
+      }
+      // ===============
+
+      .why_payvance_card {
+        border-radius: 8px;
+        position: relative;
+        background-color: #000000db;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        @media (max-width: 1023px) {
+          width: 100%;
+          height: 390px;
+        }
+
+        @media (max-width: 991px) {
+          padding: 12px;
+          margin-bottom: 0;
+        }
+
+        .why_payvance_card_content {
+          padding: 24px;
+          h2 {
+            display: inline-block;
+            border-radius: 4px;
+            border-width: 1px;
+            border: 1px solid transparent;
+            background: linear-gradient(
+                60.95deg,
+                rgba(112, 88, 238, 0.75) 16.88%,
+                rgba(201, 77, 181, 0.75) 49.03%,
+                rgba(216, 165, 87, 0.75) 81.17%
+              )
+              border-box;
+            margin-bottom: 4px;
+            box-shadow: 0px 0px 0.5px 0px #ffffff;
+
+            p {
+              font-weight: 400;
+              font-size: 14px;
+              line-height: 140%;
+              color: #ffffff;
+              background-color: #00000087;
+              padding: 2px 12px;
+              border-radius: 4px;
+              border-width: 1px;
+              margin: 0;
+            }
+          }
+          .sub_title {
+            font-weight: 600;
+            font-size: 24px;
+            line-height: 140%;
+            color: #f5f5ff;
+            padding: 10px 0px;
+
+            @media (max-width: 1399px) {
+              font-size: 18px;
+            }
+          }
+          p {
+            color: #f5f5ffb2;
+            font-weight: 400;
+            font-size: 20px;
+            line-height: 140%;
+            @media (max-width: 1399px) {
+              font-size: 16px;
+            }
+          }
+        }
+      }
+    }
+    .owl-nav {
+      line-height: 20px;
+      position: absolute;
+      bottom: 60%;
+      width: 100%;
+      display: flex;
+      @media (max-width: 1099px) {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        bottom: -10%;
+      }
+      @media (max-width: 1099px) {
+        bottom: -5%;
+      }
+
+      svg {
+        width: 24px;
+        height: 24px;
+        color: #fff;
+
+        @media (max-width: 1099px) {
+          width: 12px;
+          height: 12px;
+        }
+      }
+
+      span {
+        position: absolute;
+        width: 3.5rem;
+        height: 3.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background: radial-gradient(
+          83.33% 112.2% at 53.12% 52.08%,
+          #7058ee 0%,
+          #c94db5 50%,
+          rgba(216, 165, 87, 0.81) 100%
+        );
+        filter: drop-shadow(0px 8px 24px rgba(18, 28, 53, 0.1));
+
+        @media (max-width: 1199px) {
+          width: 3rem;
+          height: 3rem;
+        }
+        @media (max-width: 1099px) {
+          width: 2rem;
+          height: 2rem;
+        }
+
+        @media (max-width: 767px) {
+          width: 2.5rem;
+          height: 2.5rem;
+          // position: relative;
+          margin: 0 !important;
+        }
+        &::after {
+          content: "";
+        }
+
+        &.custom-prev {
+          transform: rotate(180deg);
+          left: -70px;
+          @media (max-width: 1099px) {
+            left: 45%;
+          }
+          @media (max-width: 991px) {
+            left: 43%;
+          }
+          @media (max-width: 767px) {
+            left: 35%;
+          }
+        }
+
+        &.custom-next {
+          right: -70px;
+          @media (max-width: 1099px) {
+            right: 45%;
+          }
+          @media (max-width: 991px) {
+            right: 43%;
+          }
+          @media (max-width: 767px) {
+            right: 35%;
+          }
+        }
+      }
+    }
+    .owl-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      position: relative;
+      margin-top: 30px;
+      @media (max-width: 991px) {
+        display: none;
+      }
+      button {
+        filter: drop-shadow(0px 8px 24px rgba(18, 28, 53, 0.1));
+        width: 16px;
+        height: 16px;
+        opacity: 50%;
+        border-radius: 50%;
+        padding: 2.5px !important;
+        background: linear-gradient(
+          60.95deg,
+          #7058ee 16.88%,
+          #c94db5 86.38%,
+          #d8a557 155.88%
+        );
+        -webkit-mask: linear-gradient(#fff 0 0) content-box,
+          linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        z-index: 1;
+        @media (max-width: 991px) {
+          width: 12px;
+          height: 12px;
+          border-radius: 18px;
+        }
+
+        &.active {
+          transition: all 1s ease-in-out;
+          width: 60px !important;
+          border-radius: 24px;
+          background: linear-gradient(
+            60.95deg,
+            #7058ee 16.88%,
+            #c94db5 49.03%,
+            #d8a557 81.17%
+          ) !important;
+          -webkit-mask: unset;
+          @media (max-width: 991px) {
+            width: 30px !important;
+          }
+        }
+      }
+
+      // .owl-prev,
+      // .owl-next {
+      //   color: $white;
+      //   width: 50px;
+      //   height: 50px;
+      //   border-radius: 50%;
+      //   padding: 10px !important;
+      //   transition: all 0.5s ease;
+      //   border: 1.5px solid #7058ee;
+      //   overflow: hidden;
+      //   &.disabled {
+      //     opacity: 0.4;
+      //   }
+      //   .custom-prev,
+      //   .custom-next {
+      //     position: relative;
+      //   }
+
+      //   svg {
+      //     transition: all 0.2s ease;
+      //     width: 28px;
+      //     height: 28px;
+      //     color: #7058ee;
+      //   }
+      // }
+      // .owl-prev {
+      //   svg {
+      //     transform: rotate(180deg);
+      //   }
+      // }
+    }
+  }
+}
+@keyframes bg-spin {
+  to {
+    --border-angle: 2turn;
+  }
+}
+
+//
+.images_noise {
+  position: relative;
+  overflow: hidden;
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+  height: 100%;
+  display: flex;
+  align-items: center;
+  #why_payvance_card_img {
+    &.factor_card {
+      gap: 0px !important;
+    }
+    position: relative;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+    will-change: transform;
+    animation: marquee-vertical 10s linear infinite;
+    @keyframes marquee-vertical {
+      0% {
+        transform: translateX(0%);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+  }
+  .after-img {
+    position: absolute;
+  }
+}

@@ -1,0 +1,145 @@
+@import "./variable.scss";
+.error-page-section {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  background: url("/assets/images/error-bg-img.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-size: 50%;
+  background-position: 100% 30%;
+  height: 90vh;
+
+  @media screen and (max-width: 991px) {
+    background-image: none;
+    margin-top: 165px;
+  }
+
+  canvas {
+    position: absolute;
+    width: 100%;
+    display: flex;
+    // height: 100%;
+  }
+  //  background: url('../images/error-bg-img.svg');
+  //  background-size: cover;
+  //  background-repeat: no-repeat;
+  // background-size: 50%;
+  // background-position: 100% 30%;
+
+  .error-page {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 2;
+    position: relative;
+
+    @media screen and (max-width: 991px) {
+      display: block;
+    }
+
+    .error-left-page {
+      .error-img {
+        width: 50%;
+        padding-bottom: 24px;
+      }
+
+      h2 {
+        font-size: 44px;
+        line-height: 75px;
+        font-weight: 500;
+        color: #ffffff;
+        @media screen and (max-width: 991px) {
+          line-height: 50px;
+        }
+      }
+
+      h3 {
+        font-size: 30px;
+        line-height: 45px;
+        font-weight: 300;
+        color: #ffffff;
+      }
+      p {
+        font-size: 18px;
+        line-height: 28px;
+        font-weight: 400;
+        color: #a1a1aa;
+        @media screen and (max-width: 991px) {
+          font-size: 14px;
+          line-height: 18px;
+        }
+      }
+      .buttons {
+        width: 158px;
+        margin: 0 auto;
+        border: 1px solid linear-gradient(98.24deg, #6ddcff 0%, #7f60f9 100%);
+        @media (max-width: 991px) {
+          width: 130px;
+        }
+        &.cmn-btn {
+          @include cmn-btn;
+
+          .icon {
+            left: 20px !important;
+
+            @media (max-width: 991px) {
+              left: 10px !important;
+            }
+          }
+          &:hover {
+            .icon {
+              left: -14px !important;
+            }
+          }
+        }
+      }
+    }
+
+    .error-right-page {
+      @media screen and (max-width: 991px) {
+        margin-top: 12px;
+      }
+      svg {
+        @media screen and (max-width: 991px) {
+          width: 100%;
+        }
+
+        .star {
+          animation: float 3s ease-in-out infinite;
+        }
+
+        .rotate {
+          animation: float 4s ease-in-out infinite;
+        }
+      }
+      @keyframes float {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes rotate {
+        0% {
+          transform: translate(0, 0);
+          opacity: 0.7;
+        }
+        50% {
+          transform: translate(10px, -10px);
+          opacity: 1;
+        }
+        100% {
+          transform: translate(0, 0);
+          opacity: 0.7;
+        }
+      }
+    }
+  }
+}

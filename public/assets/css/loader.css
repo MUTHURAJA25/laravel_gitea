@@ -1,0 +1,147 @@
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  width: 100vw;
+  height: 100vh;
+  background: #07101c;
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.5s ease;
+  z-index: 9999;
+  color: #fff;
+}
+
+.preloader img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: auto;
+  width: 50%;
+  mix-blend-mode: lighten;
+}
+@media (max-width: 991px) {
+  .preloader img {
+    width: 100%;
+  }
+}
+
+.txt {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: auto;
+}
+
+.preloader_inner {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 4em;
+  height: 4em;
+  line-height: 4em;
+  text-align: center;
+  font-size: 7em;
+  font-family: monospace;
+  font-weight: bolder;
+  color: #484747;
+}
+
+.show__ {
+  visibility: visible !important;
+  opacity: 1 !important;
+  transition: all 0.5s ease;
+}
+
+.txt {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  position: relative;
+  top: 200px;
+  gap: 5px;
+}
+
+.chat-bot {
+  position: fixed;
+  right: -5px;
+  bottom: 5px;
+  cursor: pointer;
+  display: inline-flex;
+  width: 120px;
+  z-index: 99;
+  display: none;
+}
+.chat-bot img {
+  width: 100%;
+  height: 100%;
+}
+
+/* =======scroll====top===== */
+#scroll_top {
+  display: inline-block;
+  background: linear-gradient(254.63deg, rgba(216, 165, 87, 0.25) 22.27%, rgba(201, 77, 181, 0.25) 49.33%, rgba(112, 88, 238, 0.25) 76.38%);
+  width: 35px;
+  height: 35px;
+  text-align: center;
+  border-radius: 50%;
+  position: fixed;
+  bottom: 125px;
+  right: 10px;
+  transition: background-color 0.3s, opacity 0.5s, visibility 0.5s;
+  opacity: 0;
+  visibility: hidden;
+  z-index: 1000;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#scroll_top::after {
+  display: none;
+}
+#scroll_top .black_arrow {
+  display: none;
+}
+#scroll_top:hover {
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+#scroll_top:hover .black_arrow {
+  display: block;
+}
+#scroll_top:hover .white_arrow {
+  display: none;
+}
+#scroll_top:active {
+  background-color: #ffffff;
+}
+#scroll_top.show__ {
+  opacity: 0.8;
+  visibility: visible;
+}
+#scroll_top.show__:hover {
+  opacity: 1;
+}
+#scroll_top svg {
+  width: 20px;
+}
+
+.form_error_msg {
+  position: absolute;
+  right: 2px;
+  bottom: -18px;
+  color: rgba(255, 0, 0, 0.6784313725);
+  font-size: 12px;
+  padding: 0px;
+  display: inline-block;
+  width: 100%;
+  text-align: right;
+}

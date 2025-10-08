@@ -1,0 +1,54 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+@import "./font.scss";
+@import "./variable.scss";
+@import "./loader.scss";
+@import "./header.scss";
+@import "./dashboard.scss";
+@import "./ecosystem.scss";
+@import "./next_gen.scss";
+@import "./frm.scss";
+@import "./why_payvance.scss";
+@import "./product_card.scss";
+@import "./product.scss";
+@import "./faq.scss";
+@import "./about_us.scss";
+@import "./legal.scss";
+@import "./footer.scss";
+@import "./book_demo.scss";
+
+.cookie {
+  position: absolute;
+  top: -2%;
+  left: 10%;
+  transform: rotate(-20deg);
+  z-index: 999;
+  transition: all 0.2s ease;
+  width: 94px;
+  @media (max-width: 1399px) {
+    top: 2%;
+    width: 55px;
+  }
+  @media (max-width: 991px) {
+    display: none;
+  }
+}
+#cookie1 {
+  position: absolute;
+  // top: 82%;
+  // left: 18%;
+  bottom: 10%;
+  left: 14%;
+  z-index: 9;
+  transition: all 0.2s ease;
+  @media (max-width: 1199px) {
+    top: 55%;
+  }
+  @media (max-width: 991px) {
+    display: none;
+  }
+}
